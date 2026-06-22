@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QA Portfolio</title>
+    <style>
+        :root {
+            --bg-color: #faf8f5;
+            --card-color: #ffffff;
+            --text-color: #2b2b2b;
+            --primary-color: #1a365d;
+            --accent-color: #2b6cb0;
+            --border-color: #e2e8f0;
+        }
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            margin: 0;
+            padding: 40px 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid var(--border-color);
+        }
+        h1 { 
+            font-size: 2rem;
+            color: var(--primary-color);
+            margin-bottom: 10px; 
+        }
+        .subtitle { 
+            color: #4a5568; 
+            font-size: 1.1rem; 
+            margin: 0;
+        }
+        
+        section {
+            background: var(--card-color);
+            padding: 35px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.03);
+            margin-bottom: 35px;
+        }
+        h2 {
+            font-size: 1.4rem;
+            border-left: 5px solid var(--primary-color);
+            padding-left: 12px;
+            margin-top: 0;
+            margin-bottom: 25px;
+            color: var(--primary-color);
+        }
+        h3 {
+            font-size: 1.15rem;
+            color: var(--accent-color);
+            margin-top: 25px;
+            margin-bottom: 15px;
+        }
+        
+        /* Skills Chart Stats */
+        .skill-bar {
+            margin-bottom: 25px;
+        }
+        .skill-info {
+            display: flex;
+            justify-content: space-between;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+        .progress-bg {
+            background: #edf2f7;
+            border-radius: 10px;
+            overflow: hidden;
+            height: 24px;
+        }
+        .progress-fill {
+            background: linear-gradient(90deg, var(--primary-color), var(--accent-color));
+            height: 100%;
+            border-radius: 10px;
+            width: 0; /* Updated via style attributes in HTML */
+        }
+        .skill-desc {
+            font-size: 0.95rem;
+            color: #4a5568;
+            margin-top: 6px;
+            padding-left: 5px;
+        }
+
+        /* Project Section */
+        .project-meta {
+            background: #f7fafc;
+            padding: 20px;
+            border-radius: 6px;
+            border: 1px solid var(--border-color);
+            font-size: 1rem;
+            margin-bottom: 25px;
+        }
+        .project-meta strong {
+            display: block;
+            font-size: 1.1rem;
+            color: var(--primary-color);
+            margin-bottom: 10px;
+        }
+        .project-meta ul { margin: 0; padding-left: 20px; }
+        .project-meta li { margin-bottom: 6px; }
+        
+        .content-block {
+            background: #ffffff;
+            border: 1px solid var(--border-color);
+            padding: 20px;
+            border-radius: 6px;
+            margin-bottom: 15px;
+        }
+        .content-block strong {
+            color: #2d3748;
+        }
+        
+        .grid-box {
+            display: table;
+            width: 100%;
+            table-layout: fixed;
+            margin-top: 20px;
+            border-collapse: separate;
+            border-spacing: 15px 0;
+        }
+        .status-card {
+            display: table-cell;
+            background: #ffffff;
+            border: 1px solid var(--border-color);
+            padding: 20px;
+            border-radius: 6px;
+            vertical-align: top;
+        }
+        .status-card h4 { margin: 0 0 10px 0; color: var(--accent-color); font-size: 1.05rem; }
+        .status-card p { margin: 0; font-size: 0.95rem; color: #4a5568; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>안녕하세요, QA 엔지니어 [이름]입니다.</h1>
+        <p class="subtitle">철저한 검증과 명확한 데이터 문서화를 지향합니다.</p>
+    </header>
+
+    <!-- 📊 직무 역량 섹션 -->
+    <section>
+        <h2>📊 기술 스택 및 직무 역량 (QA Position)</h2>
+        
+        <div class="skill-bar">
+            <div class="skill-info"><span>PowerPoint</span><span>70% 이상</span></div>
+            <div class="progress-bg"><div class="progress-fill" style="width: 75%;"></div></div>
+            <div class="skill-desc">✓ 테스트 계획서, 결과 보고서 등 시각적 리포트 작성 및 오피스군 활용 능력 탁월</div>
+        </div>
+
+        <div class="skill-bar">
+            <div class="skill-info"><span>Excel</span><span>70% 이상</span></div>
+            <div class="progress-bg"><div class="progress-fill" style="width: 75%;"></div></div>
+            <div class="skill-desc">✓ 대규모 테스트 케이스(TC) 작성, 함수 활용 데이터 통계 및 결함 지표 분석</div>
+        </div>
+
+        <div class="skill-bar">
+            <div class="skill-info"><span>Office Suite (Communication Skill)</span><span>75%</span></div>
+            <div class="progress-bg"><div class="progress-fill" style="width: 75%;"></div></div>
+            <div class="skill-desc">✓ 유관 부서와의 명확한 커뮤니케이션 및 오피스 소프트웨어를 기반으로 한 결함 공유 프로세스 수립</div>
+        </div>
+    </section>
+
+    <!-- 📝 프로젝트 경험 섹션 -->
+    <section>
+        <h2>📝 프로젝트 경험 기술서</h2>
+        
+        <div class="project-meta">
+            <strong>0. 개요</strong>
+            <ul>
+                <li><strong>사용 언어 및 환경:</strong> [예: Python, Selenium, Java, Jira 등 입력]</li>
+                <li><strong>프로젝트 목적:</strong> 어떤 목적으로 해당 프로젝트를 기획 및 시도하려고 했는지 작성하십시오.</li>
+                <li><strong>완료 및 성과:</strong> 어떤 방식으로 검증하고 리스크를 제어하여 성공적으로 완료했는지 기술하십시오.</li>
+            </ul>
+        </div>
+
+        <h2>1. 리스크 관리 및 문제 해결</h2>
+        
+        <div class="content-block">
+            <strong>🚨 프로젝트 목적을 달성할 수 없을 때 해결 방안</strong>
+            <p style="margin: 8px 0 0 0; color: #4a5568;">위기 상황(일정 지연, 핵심 기능 결함 등) 직면 시 목적 달성을 위해 QA 관점에서 수립한 구체적인 타개책과 대응 시나리오를 작성하십시오.</p>
+        </div>
+        
+        <div class="grid-box">
+            <div class="status-card">
+                <h4>📈 긍정적 혹은 부정적 결과</h4>
+                <p>제시한 해결 방안을 적용한 후 도출된 최종 결과를 데이터나 수치적 지표를 포함하여 객관적으로 기술하십시오.</p>
+            </div>
+            <div class="status-card">
+                <h4>🎯 깨달은 점과 개선 방안</h4>
+                <p>본 과정을 통해 얻은 인사이트를 바탕으로, 향후 프로젝트에서 프로세스를 어떻게 개선하고 발전시킬 것인지 서술하십시오.</p>
+            </div>
+        </div>
+    </section>
+</div>
+
+</body>
+</html>
